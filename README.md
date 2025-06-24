@@ -30,7 +30,7 @@ This is the Laravel-based Ecommerce Application for Steadfast Courier Ltd's Deve
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/ecommerce-app.git
+git clone https://github.com/gm-zesan/ecommerce-app.git
 cd ecommerce-app
 ```
 
