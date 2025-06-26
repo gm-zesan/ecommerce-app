@@ -11,7 +11,7 @@
 
     <script>
         function openTabs() {
-            const foodpandaUrl = "http://127.0.0.1:8001/auto-login?token={{ $token }}";
+            const foodpandaUrl = "https://food-app.deshicreative.com/auto-login?token={{ $token }}";
             window.open(foodpandaUrl, '_blank');
             document.getElementById('autoRedirect').submit();
         }

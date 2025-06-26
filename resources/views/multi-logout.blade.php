@@ -6,7 +6,7 @@
         window.onload = function () {
             const iframe = document.createElement('iframe');
             iframe.style.display = 'none';
-            iframe.src = 'http://127.0.0.1:8001/logout-sync';
+            iframe.src = 'https://food-app.deshicreative.com/logout-sync';
             document.body.appendChild(iframe);
 
             setTimeout(() => {
